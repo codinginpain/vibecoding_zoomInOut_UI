@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZUI Engine (Vanilla JS)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="app">
+        <canvas id="canvas"></canvas>
+        <div id="ui-overlay">
+            <div class="toolbar">
+                <button id="add-rect" title="Add Rectangle">⬜</button>
+                <button id="add-circle" title="Add Circle">⚪</button>
+                <button id="add-text" title="Add Text">T</button>
+            </div>
+            <div class="status-bar">
+                <span id="zoom-level">100%</span>
+            </div>
+        </div>
+    </div>
+    <!-- Core Systems -->
+    <script src="src/core/CanvasManager.js"></script>
+    <script src="src/core/Camera.js"></script>
+    <script src="src/scene/Node.js"></script>
+    <script src="src/scene/Scene.js"></script>
+    <script src="src/core/Renderer.js"></script>
+    <script src="src/input/InputManager.js"></script>
+
+    <!-- Shapes -->
+    <script src="src/scene/Rect.js"></script>
+    <script src="src/scene/Circle.js"></script>
+    <script src="src/scene/Text.js"></script>
+
+    <!-- Main App -->
+    <script src="src/main.js"></script>
+</body>
+
+</html>

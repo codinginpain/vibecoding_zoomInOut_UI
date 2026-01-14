@@ -1,0 +1,86 @@
+:root {
+    --bg-color: #1e1e1e;
+    --ui-bg: rgba(40, 40, 40, 0.9);
+    --ui-border: #444;
+    --text-color: #eee;
+    --accent: #0d99ff;
+    --accent-hover: #40b3ff;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--bg-color);
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
+    user-select: none; /* Prevent text selection during drag */
+}
+
+#app {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+#ui-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Let clicks pass through to canvas */
+}
+
+.toolbar {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--ui-bg);
+    border: 1px solid var(--ui-border);
+    border-radius: 8px;
+    padding: 8px;
+    display: flex;
+    gap: 8px;
+    pointer-events: auto; /* Re-enable clicks for buttons */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.toolbar button {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text-color);
+    padding: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: all 0.2s;
+}
+
+.toolbar button:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.toolbar button:active {
+    background: var(--accent);
+}
+
+.status-bar {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: var(--ui-bg);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    pointer-events: auto;
+}
